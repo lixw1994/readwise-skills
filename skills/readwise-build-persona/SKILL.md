@@ -75,4 +75,4 @@ After the quick-pass subagent returns, show the user the results and ask if they
 3. After phase 1: **Ask if they want the deep pass** or if the quick version is good enough. Also ask if they want to adjust anything.
 4. After phase 2 (if run): **Show what changed** and ask if they want to adjust anything.
 5. **If adjustments needed,** edit the file directly based on their feedback.
-6. **Confirm saved.** Tell them the file is saved and which skills will now use it (triage, quiz, feed-catchup, etc.).
+6. **Confirm saved.** Tell them the file is saved and which skills will now use it (readwise-triage, readwise-quiz, readwise-feed-catchup, etc.).

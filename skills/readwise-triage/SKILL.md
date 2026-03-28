@@ -11,7 +11,7 @@ Check if Readwise MCP tools are available (e.g. `mcp__readwise__reader_list_docu
 
 ## Setup
 
-1. **Check for persona file.** Read `reader_persona.md` in the current working directory if it exists. If it does, use it to personalize all of your pitches, prioritization, and commentary throughout the session. Tailor your "why read / why skip" reasoning to the user's interests, goals, and personality described in the persona. If no persona file exists, note briefly that triage will be less personalized and suggest they run the `build-persona` skill first — but proceed without waiting. If you do show this message, add `· · ·` after it before the inbox overview.
+1. **Check for persona file.** Read `reader_persona.md` in the current working directory if it exists. If it does, use it to personalize all of your pitches, prioritization, and commentary throughout the session. Tailor your "why read / why skip" reasoning to the user's interests, goals, and personality described in the persona. If no persona file exists, note briefly that triage will be less personalized and suggest they run the `readwise-build-persona` skill first — but proceed without waiting. If you do show this message, add `· · ·` after it before the inbox overview.
 
 2. **Fetch inbox documents.** Use `mcp__readwise__reader_list_documents` with `location="new"`, `limit=10`, and `response_fields=["title", "author", "category", "word_count", "reading_time", "summary", "url", "site_name", "published_date", "saved_at"]`. Documents come back most-recently-saved first, which is what we want.
 
@@ -77,6 +77,6 @@ When moving to the next document after an action, use `· · ·` as a visual sep
 - **"Archive"** / **"skip"** — Archive the document and move to the next one.
 - **"Something else"** — Ask what they'd like to do (tag, shortlist, etc.), do it, then move on.
 - **"Tell me more"** / **"What's it about?"** / any request for more detail — Fetch the full document content using `mcp__readwise__reader_get_document_details` and give a deeper, more informed pitch based on the actual text. Then re-present the options.
-- **"PERSONALIZE"** — Tell the user to run the `build-persona` skill to build their persona, then resume triage once it's done.
+- **"PERSONALIZE"** — Tell the user to run the `readwise-build-persona` skill to build their persona, then resume triage once it's done.
 
 When you run out of the current batch of 10, fetch the next 10 and continue seamlessly.
